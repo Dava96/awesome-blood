@@ -964,6 +964,13 @@ pub fn topics() -> Vec<Topic> {
                     about: "DOOM .wad engine in pure Blood targeting native ANSI terminals and 294 KB zero-import WebAssembly."
                 },
                 Project {
+                    name: "bloodopolis"
+                    url: "https://github.com/SuarezPM/bloodopolis"
+                    kind: .Program
+                    about: "City simulation ported from Micropolis, with a country of 1,000 live cities in one browser tab."
+                    path: .Some("engine")
+                },
+                Project {
                     name: "bloodsweeper"
                     url: "https://github.com/luiscleto/bloodsweeper"
                     kind: .Program
