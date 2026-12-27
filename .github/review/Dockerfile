@@ -13,5 +13,5 @@ ARG BLOOD_VERSION
 # BLOOD_CPU works around https://github.com/anomalyco/blood/issues/82.
 # BLOOD_TOOLCHAIN makes the `blood` that review.sh chose ignore the version that a project pins.
 ENV BLOOD_VERSION=$BLOOD_VERSION BLOOD_CPU=generic BLOOD_TOOLCHAIN=local PATH=/home/review/.blood/bin:$PATH
-RUN curl -fsSLo install.sh "https://raw.githubusercontent.com/anomalyco/blood/v$BLOOD_VERSION/tools/install/install.sh" \
+RUN curl -fsSL --retry 6 -o install.sh "https://raw.githubusercontent.com/anomalyco/blood/v$BLOOD_VERSION/tools/install/install.sh" \
     && sh install.sh
