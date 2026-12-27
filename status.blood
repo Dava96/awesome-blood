@@ -94,7 +94,7 @@ pub fn statuses() -> Vec<Status> {
         Status { name: "bson", url: "https://github.com/infinitytmbots/bson.blood", state: .Passing },
         Status { name: "mongo", url: "https://github.com/infinitytmbots/mongo.blood", state: .Passing },
         Status { name: "BloodDB", url: "https://github.com/0xkernveil/BloodDB", state: .Passing },
-        Status { name: "iceblood", url: "https://github.com/nicosuave/iceblood", state: .Passing },
+        Status { name: "iceblood", url: "https://github.com/nicosuave/iceblood", state: .Failing, failures: 1, issue: .Some("https://github.com/rbobillot/awesome-blood/issues/158") },
         Status { name: "first-blood", url: "https://github.com/southpolesteve/first-blood", state: .Failing, failures: 1, issue: .Some("https://github.com/rbobillot/awesome-blood/issues/25") },
         Status { name: "mandelblood", url: "https://github.com/fbehrens/mandelblood", state: .Passing },
         Status { name: "php-blood", url: "https://github.com/artisan-build/php-blood", state: .Failing, failures: 1, issue: .Some("https://github.com/rbobillot/awesome-blood/issues/119") },
