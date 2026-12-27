@@ -270,6 +270,7 @@ The status shows the latest result:
 | **[bloodkit](https://github.com/ilyasakin/bloodkit)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 Sandboxed virtual Bash shell and in-memory VFS in pure Blood with native CLI, C ABI and zero-import WebAssembly. | ✅ |
 | **[BloodLog](https://github.com/0xkernveil/BloodLog)** | [@0xkernveil](https://github.com/0xkernveil) | 💻 Detects and correlates events in local logs of many formats, with Sigma rules. | ✅ |
 | **[boodle](https://github.com/crqch/boodle)** | [@crqch](https://github.com/crqch) | 💻 Client for the Moodle learning platform, ported from Noodle. | ✅ |
+| **[bport](https://github.com/gonzalogjuka/bport)** | [@gonzalogjuka](https://github.com/gonzalogjuka) | 💻 Shows which program is using a port on Windows, and closes it after asking. | ➖ |
 | **[bsort](https://github.com/smrdotgg/bsort)** | [@smrdotgg](https://github.com/smrdotgg) | 💻 Rewrite of GNU sort with the same options and output. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/83) |
 | **[bsv](https://github.com/smrdotgg/bsv)** | [@smrdotgg](https://github.com/smrdotgg) | 💻 Rewrite of xsv, to query and transform CSV files, with the same commands and output. | ✅ |
 | **[btree](https://github.com/ishaan-jindal/btree)** | [@ishaan-jindal](https://github.com/ishaan-jindal) | 💻 Prints directory trees, a rewrite of GNU tree in pure Blood. | ✅ |
