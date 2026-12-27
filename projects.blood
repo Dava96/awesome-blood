@@ -1515,6 +1515,13 @@ pub fn topics() -> Vec<Topic> {
                     path: .Some("engine")
                 },
                 Project {
+                    name: "bsoup"
+                    url: "https://github.com/dallas-ng/bsoup"
+                    kind: .Package
+                    about: "Port of Python's Beautiful Soup that parses, searches, edits and prints HTML and XML."
+                    path: .Some("pkg/bsoup")
+                },
+                Project {
                     name: "html-sanitizer.blood"
                     url: "https://github.com/distortriver/html-sanitizer.blood"
                     kind: .Package
