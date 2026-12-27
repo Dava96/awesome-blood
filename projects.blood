@@ -562,6 +562,13 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Early terminal workbench whose shells keep running when its window closes."
                 },
+                Project {
+                    name: "bport"
+                    url: "https://github.com/gonzalogjuka/bport"
+                    kind: .Program
+                    about: "Shows which program is using a port on Windows, and closes it after asking."
+                    skip: .Some("Needs Windows.")
+                },
             ]
         },
         Topic {
