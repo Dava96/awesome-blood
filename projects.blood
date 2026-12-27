@@ -562,6 +562,13 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Early terminal workbench whose shells keep running when its window closes."
                 },
+                Project {
+                    name: "bdupes"
+                    url: "https://github.com/gonzalogjuka/bdupes"
+                    kind: .Program
+                    about: "Finds files with the same content on Windows, without changing or deleting anything."
+                    skip: .Some("Needs Windows.")
+                },
             ]
         },
         Topic {
