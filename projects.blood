@@ -773,7 +773,7 @@ pub fn topics() -> Vec<Topic> {
                     author: .Some("[Gabriel Volpe](https://gvolpe.com)")
                     url: "https://tangled.org/gvolpe.com/duxkie"
                     kind: .Program
-                    about: "A Dux Shell removable-media manager plugin (faster than udiskie)."
+                    about: "Dux Shell plugin that mounts, unlocks and ejects removable drives, with a daemon written in Blood."
                     skip: .Some("Needs Wayland and UDisks2.")
                 },
             ]
