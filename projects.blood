@@ -796,6 +796,14 @@ pub fn topics() -> Vec<Topic> {
                     about: "Sixty small image, video, audio, text and file tools behind one icon in the Windows tray, rewritten from QUANT."
                     skip: .Some("Needs Windows.")
                 },
+                Project {
+                    name: "duxkie"
+                    author: .Some("[Gabriel Volpe](https://gvolpe.com)")
+                    url: "https://tangled.org/gvolpe.com/duxkie"
+                    kind: .Program
+                    about: "Dux Shell plugin that mounts, unlocks and ejects removable drives, with a daemon written in Blood."
+                    skip: .Some("Needs Wayland and UDisks2.")
+                },
             ]
         },
         Topic {
