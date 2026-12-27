@@ -577,6 +577,13 @@ pub fn topics() -> Vec<Topic> {
                     skip: .Some("Needs Windows.")
                 },
                 Project {
+                    name: "bshrink"
+                    url: "https://github.com/gonzalogjuka/bshrink"
+                    kind: .Program
+                    about: "Makes a folder of JPEG photos take less space on Windows, without touching the originals."
+                    skip: .Some("Needs Windows.")
+                },
+                Project {
                     name: "bwho"
                     url: "https://github.com/gonzalogjuka/bwho"
                     kind: .Program
