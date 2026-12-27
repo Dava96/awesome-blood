@@ -768,6 +768,13 @@ pub fn topics() -> Vec<Topic> {
                     about: "Shows what's filling up your Mac, explained in plain words, and can't delete anything."
                     skip: .Some("Needs macOS.")
                 },
+                Project {
+                    name: "Traylit"
+                    url: "https://github.com/PranshuBasak/Traylit"
+                    kind: .Program
+                    about: "Sixty small image, video, audio, text and file tools behind one icon in the Windows tray, rewritten from QUANT."
+                    skip: .Some("Needs Windows.")
+                },
             ]
         },
         Topic {

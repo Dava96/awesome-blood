@@ -326,6 +326,7 @@ The status shows the latest result:
 | **[pipedown](https://github.com/saeedvaziry/pipedown)** | [@saeedvaziry](https://github.com/saeedvaziry) | 💻 Mutes every microphone of a Mac when you squeeze the stem of your AirPods. | ✅ |
 | **[Platelet](https://github.com/markshenouda/Platelet)** | [@markshenouda](https://github.com/markshenouda) | 💻 Controls a Mac by voice, with local speech recognition and planning. | ➖ |
 | **[transfuse](https://github.com/atlesque/transfuse)** | [@atlesque](https://github.com/atlesque) | 💻 Converts images, data and other files locally, in the browser, as an app or on the command line. | ✅ |
+| **[Traylit](https://github.com/PranshuBasak/Traylit)** | [@PranshuBasak](https://github.com/PranshuBasak) | 💻 Sixty small image, video, audio, text and file tools behind one icon in the Windows tray, rewritten from QUANT. | ➖ |
 | **[vamprland](https://github.com/lutvzn/vamprland)** | [@lutvzn](https://github.com/lutvzn) | 💻 Wayland compositor that places windows in columns on a scrolling strip. | ✅ |
 | **[vixen](https://github.com/adonm/vixen)** | [@adonm](https://github.com/adonm) | 💻 Minimal web browser with its own HTML, CSS and JavaScript engines. | ✅ |
 | **[whats-filling-my-mac](https://github.com/shivkodam/whats-filling-my-mac)** | [@shivkodam](https://github.com/shivkodam) | 💻 Shows what's filling up your Mac, explained in plain words, and can't delete anything. | ➖ |
