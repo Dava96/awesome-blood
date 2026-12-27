@@ -219,6 +219,13 @@ pub fn topics() -> Vec<Topic> {
                     skip: .Some("Its tests need files from another repository.")
                 },
                 Project {
+                    name: "sanguicord"
+                    url: "https://github.com/orkuhh/sanguicord"
+                    kind: .Package
+                    about: "Discord bot library with typed events, slash commands, message builders and offline replay without system capabilities."
+                    path: .Some("core")
+                },
+                Project {
                     name: "sanguicord.live"
                     url: "https://github.com/orkuhh/sanguicord"
                     kind: .Package
@@ -420,6 +427,13 @@ pub fn topics() -> Vec<Topic> {
                     url: "https://github.com/ishaan-jindal/btree"
                     kind: .Program
                     about: "Prints directory trees, a rewrite of GNU tree in pure Blood."
+                },
+                Project {
+                    name: "ccsync"
+                    url: "https://github.com/aoprisan/ccsync"
+                    kind: .Program
+                    about: "Syncs and backs up Claude Code state across machines, with git sync, profiles, a TUI and archives that use unaudited cryptography."
+                    path: .Some("blood")
                 },
                 Project {
                     name: "envbro"
@@ -969,6 +983,13 @@ pub fn topics() -> Vec<Topic> {
                     url: "https://github.com/ilyasakin/blooddoom"
                     kind: .Program
                     about: "DOOM .wad engine in pure Blood targeting native ANSI terminals and 294 KB zero-import WebAssembly."
+                },
+                Project {
+                    name: "bloodopolis"
+                    url: "https://github.com/SuarezPM/bloodopolis"
+                    kind: .Program
+                    about: "City simulation ported from Micropolis, with a country of 1,000 live cities in one browser tab."
+                    path: .Some("engine")
                 },
                 Project {
                     name: "bloodsweeper"
