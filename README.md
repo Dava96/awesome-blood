@@ -257,6 +257,7 @@ The status shows the latest result:
 |---|---|---|:---:|
 | **[apexkb-blood](https://github.com/estridell/apexkb-blood)** | [@estridell](https://github.com/estridell) | 💻 Controls SteelSeries Apex keyboards on Linux, from key colors to the OLED screen. | ✅ |
 | **[baoc](https://github.com/WillCraig/baoc)** | [@WillCraig](https://github.com/WillCraig) | 💻 Early client for Advent of Code, a reimplementation of aoc-cli. | ✅ |
+| **[bcloc](https://github.com/caspiano/blood-cloc)** | [@caspiano](https://github.com/caspiano) | 💻 Counts code, comments and blank lines by language. | ✅ |
 | **[bleedhix](https://github.com/kulmicas/bleedhix)** | [@kulmicas](https://github.com/kulmicas) | 💻 Modal text editor for the terminal, with Helix-style keys. | ✅ |
 | **[bless](https://github.com/hyein-cbio/bless)** | [@hyein-cbio](https://github.com/hyein-cbio) | 💻 Terminal pager for plain text and BGZF-compressed files. | ✅ |
 | **[blood-adb-client](https://github.com/milesegan/blood-adb-client)** | [@milesegan](https://github.com/milesegan) | 💻 Android Debug Bridge client and library, ported from adb_client. | ✅ |
@@ -270,6 +271,7 @@ The status shows the latest result:
 | **[bsort](https://github.com/smrdotgg/bsort)** | [@smrdotgg](https://github.com/smrdotgg) | 💻 Rewrite of GNU sort with the same options and output. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/83) |
 | **[bsv](https://github.com/smrdotgg/bsv)** | [@smrdotgg](https://github.com/smrdotgg) | 💻 Rewrite of xsv, to query and transform CSV files, with the same commands and output. | ✅ |
 | **[btree](https://github.com/ishaan-jindal/btree)** | [@ishaan-jindal](https://github.com/ishaan-jindal) | 💻 Prints directory trees, a rewrite of GNU tree in pure Blood. | ✅ |
+| **[ccsync](https://github.com/aoprisan/ccsync)** | [@aoprisan](https://github.com/aoprisan) | 💻 Syncs and backs up Claude Code state across machines, with git sync, profiles, a TUI and archives that use unaudited cryptography. | ➖ |
 | **[eda](https://github.com/ashaney/eda)** | [@ashaney](https://github.com/ashaney) | 💻 Three-pane file manager with previews and Git support. | ✅ |
 | **[envbro](https://github.com/nicolasLuduena/envbro)** | [@nicolasLuduena](https://github.com/nicolasLuduena) | 💻 Encrypted local vault for development keys that can inject them into commands, with unaudited cryptography. | ✅ |
 | **[FelineStateMachine/bsed](https://github.com/FelineStateMachine/bsed)** | [@FelineStateMachine](https://github.com/FelineStateMachine) | 💻 Streaming sed that follows POSIX, with modes for GNU and macOS scripts. | ✅ |
@@ -424,6 +426,7 @@ The status shows the latest result:
 | **[blood-brotli](https://github.com/arch-fan/blood-brotli)** | [@arch-fan](https://github.com/arch-fan) | 📦 Brotli encoder with levels 0 to 11, streams and dictionaries, also usable as a C library. | ✅ |
 | **[blood-nfd](https://github.com/tedin7/blood-nfd)** | [@tedin7](https://github.com/tedin7) | 📦 Normalizes Unicode text to NFD, and folds it for searches that ignore case and accents. | ✅ |
 | **[blutwurst](https://github.com/fnumatic/blutwurst)** | [@fnumatic](https://github.com/fnumatic) | 📦 Parses and writes KDL v2 documents. | ✅ |
+| **[columns](https://github.com/Dava96/columns)** | [@Dava96](https://github.com/Dava96) | 📦 Derives structure-of-arrays collections from ordinary structs and lets you choose storage for each field. | ✅ |
 | **[humanize](https://github.com/infinitytmbots/humanize.blood)** | [@infinitytmbots](https://github.com/infinitytmbots) | 📦 Formats and parses human-readable numbers, sizes and durations, and displays relative times. | ✅ |
 | **[libphonenumber.blood](https://github.com/distortriver/libphonenumber.blood)** | [@distortriver](https://github.com/distortriver) | 📦 Port of Google's libphonenumber that parses, validates and formats phone numbers of every country. | ✅ |
 | **[openhours-blood](https://github.com/chneau/openhours-blood)** | [@chneau](https://github.com/chneau) | 📦 Parses and queries a subset of the OpenStreetMap opening hours format. | ✅ |
