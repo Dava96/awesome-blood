@@ -576,6 +576,13 @@ pub fn topics() -> Vec<Topic> {
                     about: "Shows which program is using a port on Windows, and closes it after asking."
                     skip: .Some("Needs Windows.")
                 },
+                Project {
+                    name: "bwho"
+                    url: "https://github.com/gonzalogjuka/bwho"
+                    kind: .Program
+                    about: "Shows which program is using a file or folder on Windows, and closes it after asking."
+                    skip: .Some("Needs Windows.")
+                },
             ]
         },
         Topic {
