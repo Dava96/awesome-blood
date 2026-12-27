@@ -318,6 +318,7 @@ The status shows the latest result:
 | **[CatsCompagnon](https://github.com/zHaytam/CatsCompagnon)** | [@zHaytam](https://github.com/zHaytam) | 💻 Two pixel-art cats that live on the Windows 11 taskbar. | ✅ |
 | **[Chum](https://github.com/xxxoooxoxo/Chum)** | [@xxxoooxoxo](https://github.com/xxxoooxoxo) | 💻 Small Markdown notes window that floats over other macOS apps. | ➖ |
 | **[diskpulse](https://github.com/ngutman/diskpulse)** | [@ngutman](https://github.com/ngutman) | 💻 Shows what is filling the disk of a Mac, in real time. | ➖ |
+| **[duxkie](https://tangled.org/gvolpe.com/duxkie)** | [Gabriel Volpe](https://gvolpe.com) | 💻 A Dux Shell removable-media manager plugin (faster than udiskie). | ➖ |
 | **[Glimpse](https://github.com/ExtraBinoss/Glimpse)** | [@ExtraBinoss](https://github.com/ExtraBinoss) | 💻 File previewer for GNOME Files, for documents, videos and 3D models. | ➖ |
 | **[napkin](https://github.com/inxilpro/napkin)** | [@inxilpro](https://github.com/inxilpro) | 💻 Notepad calculator for macOS that answers math typed in plain words. | ✅ |
 | **[omashop](https://github.com/ferdousbhai/omashop)** | [@ferdousbhai](https://github.com/ferdousbhai) | 💻 Native shopping app and CLI for Linux (Vulkan) and macOS (Metal) with curated animal-free picks, clipboard visual search across Shopify Global Catalog, and local price-drop alerts. | ➖ |

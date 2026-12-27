@@ -768,6 +768,14 @@ pub fn topics() -> Vec<Topic> {
                     about: "Shows what's filling up your Mac, explained in plain words, and can't delete anything."
                     skip: .Some("Needs macOS.")
                 },
+                Project {
+                    name: "duxkie"
+                    author: .Some("[Gabriel Volpe](https://gvolpe.com)")
+                    url: "https://tangled.org/gvolpe.com/duxkie"
+                    kind: .Program
+                    about: "A Dux Shell removable-media manager plugin (faster than udiskie)."
+                    skip: .Some("Needs Wayland and UDisks2.")
+                },
             ]
         },
         Topic {
