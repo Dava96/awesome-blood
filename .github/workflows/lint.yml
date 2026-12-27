@@ -23,7 +23,7 @@ jobs:
         run: echo "BLOOD_VERSION=$(.github/blood-version.sh)" >> "$GITHUB_ENV"
       - name: Install Blood
         run: |
-          curl -fsSLo "$RUNNER_TEMP/install.sh" "https://raw.githubusercontent.com/anomalyco/blood/v$BLOOD_VERSION/tools/install/install.sh"
+          curl -fsSL --retry 6 -o "$RUNNER_TEMP/install.sh" "https://raw.githubusercontent.com/anomalyco/blood/v$BLOOD_VERSION/tools/install/install.sh"
           sh "$RUNNER_TEMP/install.sh"
           echo "$HOME/.blood/bin" >> "$GITHUB_PATH"
       - name: Test the checker

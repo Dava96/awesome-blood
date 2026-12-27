@@ -46,7 +46,7 @@ jobs:
           echo "version=$version" >> "$GITHUB_OUTPUT"
       - name: Install Blood
         run: |
-          curl -fsSLo "$RUNNER_TEMP/install.sh" "https://raw.githubusercontent.com/anomalyco/blood/v$BLOOD_VERSION/tools/install/install.sh"
+          curl -fsSL --retry 6 -o "$RUNNER_TEMP/install.sh" "https://raw.githubusercontent.com/anomalyco/blood/v$BLOOD_VERSION/tools/install/install.sh"
           sh "$RUNNER_TEMP/install.sh"
           echo "$HOME/.blood/bin" >> "$GITHUB_PATH"
       - name: List the projects to review
@@ -136,7 +136,7 @@ jobs:
           ref: main
       - name: Install Blood
         run: |
-          curl -fsSLo "$RUNNER_TEMP/install.sh" "https://raw.githubusercontent.com/anomalyco/blood/v$BLOOD_VERSION/tools/install/install.sh"
+          curl -fsSL --retry 6 -o "$RUNNER_TEMP/install.sh" "https://raw.githubusercontent.com/anomalyco/blood/v$BLOOD_VERSION/tools/install/install.sh"
           sh "$RUNNER_TEMP/install.sh"
           echo "$HOME/.blood/bin" >> "$GITHUB_PATH"
       - name: Record the results
