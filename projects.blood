@@ -219,6 +219,13 @@ pub fn topics() -> Vec<Topic> {
                     skip: .Some("Its tests need files from another repository.")
                 },
                 Project {
+                    name: "sanguicord.live"
+                    url: "https://github.com/orkuhh/sanguicord"
+                    kind: .Package
+                    about: "Native Discord Gateway and REST transport for Sanguicord with session resume and rate limits, using Blood’s experimental, unaudited TLS."
+                    path: .Some("live")
+                },
+                Project {
                     name: "telegram-bot.blood"
                     url: "https://github.com/distortriver/telegram-bot.blood"
                     kind: .Package
