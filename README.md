@@ -231,6 +231,7 @@ The status shows the latest result:
 | **[inboxjot-blood](https://github.com/inboxjot/inboxjot-blood)** | [@inboxjot](https://github.com/inboxjot) | 📦 Experimental official SDK for the Inboxjot email API. | ✅ |
 | **[JakubSokolowski/sanguine](https://github.com/JakubSokolowski/sanguine)** | [@JakubSokolowski](https://github.com/JakubSokolowski) | 💻 Distributed S3-compatible object store built on Raft, with deterministic simulation tests. | ✅ |
 | **[postshiba-blood](https://github.com/postshiba/postshiba-blood)** | [@postshiba](https://github.com/postshiba) | 📦 Experimental client for the PostShiba email API, with stubs to test sends offline. | ➖ |
+| **[sanguicord](https://github.com/orkuhh/sanguicord)** | [@orkuhh](https://github.com/orkuhh) | 📦 Discord bot library with typed events, slash commands, message builders and offline replay without system capabilities. | ➖ |
 | **[telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood)** | [@distortriver](https://github.com/distortriver) | 📦 Telegram Bot API library with every method and type, long polling, webhooks and file uploads. | ✅ |
 | **[temporal-blood](https://github.com/jmeyers35/temporal-blood)** | [@jmeyers35](https://github.com/jmeyers35) | 📦 Experimental Temporal SDK that runs workflows written in Blood over gRPC. | ✅ |
 
@@ -271,7 +272,7 @@ The status shows the latest result:
 | **[bsort](https://github.com/smrdotgg/bsort)** | [@smrdotgg](https://github.com/smrdotgg) | 💻 Rewrite of GNU sort with the same options and output. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/83) |
 | **[bsv](https://github.com/smrdotgg/bsv)** | [@smrdotgg](https://github.com/smrdotgg) | 💻 Rewrite of xsv, to query and transform CSV files, with the same commands and output. | ✅ |
 | **[btree](https://github.com/ishaan-jindal/btree)** | [@ishaan-jindal](https://github.com/ishaan-jindal) | 💻 Prints directory trees, a rewrite of GNU tree in pure Blood. | ✅ |
-| **[ccsync](https://github.com/aoprisan/ccsync)** | [@aoprisan](https://github.com/aoprisan) | 💻 Syncs and backs up Claude Code state across machines, with git sync, profiles, a TUI and archives that use unaudited cryptography. | ➖ |
+| **[ccsync](https://github.com/aoprisan/ccsync)** | [@aoprisan](https://github.com/aoprisan) | 💻 Syncs and backs up Claude Code state across machines, with git sync, profiles, a TUI and archives that use unaudited cryptography. | ✅ |
 | **[eda](https://github.com/ashaney/eda)** | [@ashaney](https://github.com/ashaney) | 💻 Three-pane file manager with previews and Git support. | ✅ |
 | **[envbro](https://github.com/nicolasLuduena/envbro)** | [@nicolasLuduena](https://github.com/nicolasLuduena) | 💻 Encrypted local vault for development keys that can inject them into commands, with unaudited cryptography. | ✅ |
 | **[FelineStateMachine/bsed](https://github.com/FelineStateMachine/bsed)** | [@FelineStateMachine](https://github.com/FelineStateMachine) | 💻 Streaming sed that follows POSIX, with modes for GNU and macOS scripts. | ✅ |
@@ -328,6 +329,7 @@ The status shows the latest result:
 | **[pipedown](https://github.com/saeedvaziry/pipedown)** | [@saeedvaziry](https://github.com/saeedvaziry) | 💻 Mutes every microphone of a Mac when you squeeze the stem of your AirPods. | ✅ |
 | **[Platelet](https://github.com/markshenouda/Platelet)** | [@markshenouda](https://github.com/markshenouda) | 💻 Controls a Mac by voice, with local speech recognition and planning. | ➖ |
 | **[transfuse](https://github.com/atlesque/transfuse)** | [@atlesque](https://github.com/atlesque) | 💻 Converts images, data and other files locally, in the browser, as an app or on the command line. | ✅ |
+| **[Traylit](https://github.com/PranshuBasak/Traylit)** | [@PranshuBasak](https://github.com/PranshuBasak) | 💻 Sixty small image, video, audio, text and file tools behind one icon in the Windows tray, rewritten from QUANT. | ➖ |
 | **[vamprland](https://github.com/lutvzn/vamprland)** | [@lutvzn](https://github.com/lutvzn) | 💻 Wayland compositor that places windows in columns on a scrolling strip. | ✅ |
 | **[vixen](https://github.com/adonm/vixen)** | [@adonm](https://github.com/adonm) | 💻 Minimal web browser with its own HTML, CSS and JavaScript engines. | ✅ |
 | **[whats-filling-my-mac](https://github.com/shivkodam/whats-filling-my-mac)** | [@shivkodam](https://github.com/shivkodam) | 💻 Shows what's filling up your Mac, explained in plain words, and can't delete anything. | ➖ |
@@ -374,6 +376,7 @@ The status shows the latest result:
 | **[blood2d](https://github.com/sapatevaibhav/blood2D)** | [@sapatevaibhav](https://github.com/sapatevaibhav) | 📦 Code-first 2D game framework for Android with Aseprite decoding, sprite batching, SDF text, saves, Vulkan/GLES 3.0 rendering, and AAudio sound. | ✅ |
 | **[bloodcraft](https://github.com/nearbycoder/bloodcraft)** | [@nearbycoder](https://github.com/nearbycoder) | 💻 Sandbox game made of blocks, alone or with friends, with plugins. | ➖ |
 | **[blooddoom](https://github.com/ilyasakin/blooddoom)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 DOOM .wad engine in pure Blood targeting native ANSI terminals and 294 KB zero-import WebAssembly. | ✅ |
+| **[bloodopolis](https://github.com/SuarezPM/bloodopolis)** | [@SuarezPM](https://github.com/SuarezPM) | 💻 City simulation ported from Micropolis, with a country of 1,000 live cities in one browser tab. | ➖ |
 | **[bloodsweeper](https://github.com/luiscleto/bloodsweeper)** | [@luiscleto](https://github.com/luiscleto) | 💻 Minesweeper with a no-guess assist, playable in the browser. | ✅ |
 | **[bloody](https://github.com/devteapot/bloody)** | [@devteapot](https://github.com/devteapot) | 💻 Game engine for 2D, 3D, servers and the web, built on an entity component system. | ➖ |
 | **[boom](https://github.com/pank-su/boom)** | [@pank-su](https://github.com/pank-su) | 💻 Alpha port of DOOM that runs the Freedoom campaigns, natively and in the browser. | ✅ |

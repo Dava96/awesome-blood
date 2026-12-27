@@ -219,6 +219,13 @@ pub fn topics() -> Vec<Topic> {
                     skip: .Some("Its tests need files from another repository.")
                 },
                 Project {
+                    name: "sanguicord"
+                    url: "https://github.com/orkuhh/sanguicord"
+                    kind: .Package
+                    about: "Discord bot library with typed events, slash commands, message builders and offline replay without system capabilities."
+                    path: .Some("core")
+                },
+                Project {
                     name: "telegram-bot.blood"
                     url: "https://github.com/distortriver/telegram-bot.blood"
                     kind: .Package
@@ -776,6 +783,13 @@ pub fn topics() -> Vec<Topic> {
                     skip: .Some("Needs macOS.")
                 },
                 Project {
+                    name: "Traylit"
+                    url: "https://github.com/PranshuBasak/Traylit"
+                    kind: .Program
+                    about: "Sixty small image, video, audio, text and file tools behind one icon in the Windows tray, rewritten from QUANT."
+                    skip: .Some("Needs Windows.")
+                },
+                Project {
                     name: "duxkie"
                     author: .Some("[Gabriel Volpe](https://gvolpe.com)")
                     url: "https://tangled.org/gvolpe.com/duxkie"
@@ -977,6 +991,13 @@ pub fn topics() -> Vec<Topic> {
                     url: "https://github.com/ilyasakin/blooddoom"
                     kind: .Program
                     about: "DOOM .wad engine in pure Blood targeting native ANSI terminals and 294 KB zero-import WebAssembly."
+                },
+                Project {
+                    name: "bloodopolis"
+                    url: "https://github.com/SuarezPM/bloodopolis"
+                    kind: .Program
+                    about: "City simulation ported from Micropolis, with a country of 1,000 live cities in one browser tab."
+                    path: .Some("engine")
                 },
                 Project {
                     name: "bloodsweeper"
