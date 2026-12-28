@@ -392,6 +392,13 @@ pub fn topics() -> Vec<Topic> {
             emoji: "📟"
             projects: [
                 Project {
+                    name: "bloodpdf"
+                    url: "https://github.com/ilyasakin/bloodpdf"
+                    kind: .Program
+                    about: "HTML5 and CSS3 Paged Media to PDF 1.7 engine with TrueType UTF-8 subsetting, inline SVG, native CLI, zero-import WebAssembly, and npm, PyPI, NuGet, and Homebrew packages."
+                },
+
+                Project {
                     name: "bcloc"
                     url: "https://github.com/caspiano/blood-cloc"
                     kind: .Program
