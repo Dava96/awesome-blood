@@ -577,6 +577,12 @@ pub fn topics() -> Vec<Topic> {
                     skip: .Some("Needs Windows.")
                 },
                 Project {
+                    name: "brsync"
+                    url: "https://github.com/isturiz/brsync"
+                    kind: .Program
+                    about: "Early port of rsync that speaks its wire protocol, so the other end can be stock rsync."
+                },
+                Project {
                     name: "bwho"
                     url: "https://github.com/gonzalogjuka/bwho"
                     kind: .Program
