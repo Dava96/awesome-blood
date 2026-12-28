@@ -81,6 +81,13 @@ pub fn topics() -> Vec<Topic> {
                     path: .Some("llm_api")
                 },
                 Project {
+                    name: "blood-ml-lab"
+                    url: "https://github.com/AmiraliFirouzi/BLOOD-ML-LAB"
+                    kind: .Package
+                    about: "Implements machine learning algorithms from scratch in pure Blood, with tests, plots, and reproducible cross-language benchmarks."
+                    path: .Some("ml")
+                },
+                Project {
                     name: "blood-moe"
                     url: "https://github.com/0xZKnw/blood-moe"
                     kind: .Package
