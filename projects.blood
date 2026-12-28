@@ -583,6 +583,12 @@ pub fn topics() -> Vec<Topic> {
                     about: "Shows which program is using a file or folder on Windows, and closes it after asking."
                     skip: .Some("Needs Windows.")
                 },
+                Project {
+                    name: "zoxblood"
+                    url: "https://github.com/isturiz/zoxblood"
+                    kind: .Program
+                    about: "Jumps to the directories you use most, a port of zoxide that shares its database and understands typos."
+                },
             ]
         },
         Topic {
