@@ -613,6 +613,13 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program,
                     about: "An analytical SQL query engine for Apache Iceberg tables on object storage, written in pure Blood."
                 },
+                Project {
+                    name: "slaughter"
+                    url: "https://github.com/oorestisime/slaughterhouse"
+                    kind: .Program
+                    about: "ClickHouse client for the terminal, with live server monitoring and query diagnosis, built on a native-protocol library in the same repository."
+                    path: .Some("cli")
+                },
             ]
         },
         Topic {
