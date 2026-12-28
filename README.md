@@ -172,12 +172,12 @@ The status shows the latest result:
 | **[bctx](https://github.com/saadel/bctx)** | [@saadel](https://github.com/saadel) | 💻 Codebase context engine that gives coding agents a repository map, search and impact analysis over MCP. | ✅ |
 | **[blood-computer-use](https://github.com/robzilla1738/blood-computer-use)** | [@robzilla1738](https://github.com/robzilla1738) | 📦 Lets AI agents use Mac apps in the background, without taking over your pointer or keyboard. | ✅ |
 | **[blood-mcp](https://github.com/ericfode/blood-mcp)** | [@ericfode](https://github.com/ericfode) | 📦 Model Context Protocol servers and clients over HTTP, with input schemas made from Blood types. | ✅ |
-| **[bloodborne](https://github.com/sxnzs/bloodborne)** | [@sxnzs](https://github.com/sxnzs) | 💻 Terminal coding agent, ported from Pi and compatible with its profiles and sessions. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/154) |
+| **[bloodborne](https://github.com/sxnzs/bloodborne)** | [@sxnzs](https://github.com/sxnzs) | 💻 Terminal coding agent, ported from Pi and compatible with its profiles and sessions. | ✅ |
 | **[bloodgraph](https://github.com/oieduardorabelo/bloodgraph)** | [@oieduardorabelo](https://github.com/oieduardorabelo) | 📦 Early workflow runtime inspired by LangGraph that saves every step to survive crashes. | ✅ |
 | **[bloody-agents](https://github.com/hlix-ai/bloody-agents)** | [@hlix-ai](https://github.com/hlix-ai) | 📦 Blood-native framework for durable agents, workflows and graphs that runs the same code natively and on Cloudflare Workers, Vercel, Netlify and Deno. | ✅ |
 | **[jamesward/blood-mcp](https://github.com/jamesward/blood-mcp)** | [@jamesward](https://github.com/jamesward) | 📦 Model Context Protocol servers and clients over stdio and HTTP, with the Tasks, Skills and MCP Apps extensions and authorization. | ✅ |
 | **[mcp-blood](https://github.com/phil65/mcp-blood)** | [@phil65](https://github.com/phil65) | 📦 Experimental Model Context Protocol servers and clients, over stdio and HTTP. | ✅ |
-| **[mcp-blood-sdk](https://github.com/reality-tunnel/mcp-blood-sdk)** | [@reality-tunnel](https://github.com/reality-tunnel) | 📦 Model Context Protocol SDK for servers and clients, with the Tasks and Events extensions and OAuth. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/121) |
+| **[mcp-blood-sdk](https://github.com/reality-tunnel/mcp-blood-sdk)** | [@reality-tunnel](https://github.com/reality-tunnel) | 📦 Model Context Protocol SDK for servers and clients, with the Tasks and Events extensions and OAuth. | ✅ |
 | **[odst](https://github.com/jackbisceglia/odst)** | [@jackbisceglia](https://github.com/jackbisceglia) | 💻 Early engine that runs coding agent sessions and lets you follow them from several clients. | ✅ |
 | **[openrouter-blood-sdk](https://github.com/oieduardorabelo/openrouter-blood-sdk)** | [@oieduardorabelo](https://github.com/oieduardorabelo) | 📦 Unofficial OpenRouter SDK, from chat and streaming to embeddings, images and audio. | ✅ |
 | **[rss2mcp](https://github.com/jamesward/rss2mcp)** | [@jamesward](https://github.com/jamesward) | 💻 MCP server that sends agents an event for each new item of an RSS or Atom feed. | ✅ |
@@ -219,7 +219,7 @@ The status shows the latest result:
 | **[blood-fetch](https://github.com/jamesward/blood-fetch)** | [@jamesward](https://github.com/jamesward) | 📦 Fetches URLs that users supply, blocking private addresses and limiting redirects, size and time, with its own TLS 1.2 client. | ✅ |
 | **[blood-jwt](https://github.com/jamesward/blood-jwt)** | [@jamesward](https://github.com/jamesward) | 📦 JSON Web Tokens with RSA and ECDSA verification, JWK Sets and remote key sets with rotation, with unaudited cryptography. | ✅ |
 | **[blood-mongo](https://github.com/tedin7/blood-mongo)** | [@tedin7](https://github.com/tedin7) | 📦 MongoDB client and BSON library without C code, for private networks as it has no TLS. | ✅ |
-| **[blood-oath](https://github.com/baronunread/blood-oath)** | [@baronunread](https://github.com/baronunread) | 📦 Early accounts and sign-in for apps, with passwords, sessions and GitHub sign-in in SQLite or PostgreSQL, with unaudited cryptography. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/153) |
+| **[blood-oath](https://github.com/baronunread/blood-oath)** | [@baronunread](https://github.com/baronunread) | 📦 Early accounts and sign-in for apps, with passwords, sessions and GitHub sign-in in SQLite or PostgreSQL, with unaudited cryptography. | ✅ |
 | **[blood-oauth](https://github.com/ericfode/blood-oauth)** | [@ericfode](https://github.com/ericfode) | 📦 OAuth 2.1 authorization server that follows the sign-in rules of the Model Context Protocol. | ✅ |
 | **[blood-passkey](https://github.com/ericfode/blood-passkey)** | [@ericfode](https://github.com/ericfode) | 📦 Checks passkey registrations and sign-ins (WebAuthn level 3). | ✅ |
 | **[blood-snmp](https://github.com/wmclendon/blood-snmp)** | [@wmclendon](https://github.com/wmclendon) | 📦 Read-only SNMP v2c and v3 client library with a small command-line tool, with unaudited cryptography. | ✅ |
@@ -234,7 +234,7 @@ The status shows the latest result:
 | **[sanguicord](https://github.com/orkuhh/sanguicord/tree/HEAD/core)** | [@orkuhh](https://github.com/orkuhh) | 📦 Discord bot library with typed events, slash commands, message builders and offline replay without system capabilities. | ✅ |
 | **[sanguicord.live](https://github.com/orkuhh/sanguicord/tree/HEAD/live)** | [@orkuhh](https://github.com/orkuhh) | 📦 Native Discord Gateway and REST transport for Sanguicord with session resume and rate limits, using Blood’s experimental, unaudited TLS. | ✅ |
 | **[telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood)** | [@distortriver](https://github.com/distortriver) | 📦 Telegram Bot API library with every method and type, long polling, webhooks and file uploads. | ✅ |
-| **[temporal-blood](https://github.com/jmeyers35/temporal-blood)** | [@jmeyers35](https://github.com/jmeyers35) | 📦 Experimental Temporal SDK that runs workflows written in Blood over gRPC. | ✅ |
+| **[temporal-blood](https://github.com/jmeyers35/temporal-blood)** | [@jmeyers35](https://github.com/jmeyers35) | 📦 Experimental Temporal SDK that runs workflows written in Blood over gRPC. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/170) |
 
 ### 🎬 Audio and video
 
@@ -295,7 +295,7 @@ The status shows the latest result:
 |---|---|---|:---:|
 | **[BloodDB](https://github.com/0xkernveil/BloodDB)** | [@0xkernveil](https://github.com/0xkernveil) | 💻 Embedded single-file database with versions, branches, diffs and merges. | ✅ |
 | **[bson](https://github.com/infinitytmbots/bson.blood)** | [@infinitytmbots](https://github.com/infinitytmbots) | 📦 BSON and MongoDB Extended JSON. | ✅ |
-| **[iceblood](https://github.com/nicosuave/iceblood)** | [@nicosuave](https://github.com/nicosuave) | 💻 An analytical SQL query engine for Apache Iceberg tables on object storage, written in pure Blood. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/158) |
+| **[iceblood](https://github.com/nicosuave/iceblood)** | [@nicosuave](https://github.com/nicosuave) | 💻 An analytical SQL query engine for Apache Iceberg tables on object storage, written in pure Blood. | ✅ |
 | **[linq](https://github.com/dzmitrys-dev/linq-blood-lang)** | [@dzmitrys-dev](https://github.com/dzmitrys-dev) | 📦 Pre-alpha query library with C# LINQ-style operators over lists and streams, and a typed SQL builder for SQLite and PostgreSQL. | ➖ |
 | **[mongo](https://github.com/infinitytmbots/mongo.blood)** | [@infinitytmbots](https://github.com/infinitytmbots) | 📦 A MongoDB client for Blood Lang. | ✅ |
 
