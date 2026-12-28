@@ -838,6 +838,13 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🔧"
             projects: [
                 Project {
+                    name: "bloodywasm-optimizer"
+                    url: "https://github.com/ilyasakin/bloodywasm-optimizer"
+                    kind: .Program
+                    about: "Pure-Blood WebAssembly binary optimizer with a wasm-opt-compatible native CLI, self-hosting zero-import WebAssembly build, and npm, PyPI, NuGet, and Homebrew packages."
+                },
+
+                Project {
                     name: "bloodywasm"
                     url: "https://github.com/ilyasakin/bloodywasm"
                     kind: .Package
