@@ -195,6 +195,7 @@ The status shows the latest result:
 | **[blood-jinja](https://github.com/0xZKnw/blood-jinja)** | [@0xZKnw](https://github.com/0xZKnw) | 📦 Renders text templates in a subset of Jinja from JSON data. | ✅ |
 | **[blood-kv-cache](https://github.com/0xZKnw/blood-kv-cache)** | [@0xZKnw](https://github.com/0xZKnw) | 📦 Paged key-value cache for language models, with prefix sharing, snapshots and optional quantization. | ✅ |
 | **[blood-llm-api](https://github.com/0xZKnw/blood-llm-api)** | [@0xZKnw](https://github.com/0xZKnw) | 📦 Parses and writes the OpenAI Chat Completions format for servers, streaming included. | ✅ |
+| **[blood-ml-lab](https://github.com/AmiraliFirouzi/BLOOD-ML-LAB)** | [@AmiraliFirouzi](https://github.com/AmiraliFirouzi) | 📦 Implements machine learning algorithms from scratch in pure Blood, with tests, plots, and reproducible cross-language benchmarks. | ➖ |
 | **[blood-moe](https://github.com/0xZKnw/blood-moe)** | [@0xZKnw](https://github.com/0xZKnw) | 📦 Mixture-of-experts routing and dispatch on the CPU. | ✅ |
 | **[blood-nn](https://github.com/0xZKnw/blood-nn)** | [@0xZKnw](https://github.com/0xZKnw) | 📦 Neural-network primitives for the CPU, with checked errors. | ✅ |
 | **[blood-nn-metal](https://github.com/0xZKnw/blood-nn-metal)** | [@0xZKnw](https://github.com/0xZKnw) | 📦 Neural-network primitives for Apple Metal. | ➖ |
