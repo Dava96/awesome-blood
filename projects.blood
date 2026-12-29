@@ -1327,6 +1327,12 @@ pub fn topics() -> Vec<Topic> {
                     about: "Port of Google's libphonenumber that parses, validates and formats phone numbers of every country."
                 },
                 Project {
+                    name: "refine"
+                    url: "https://github.com/Dava96/refine"
+                    kind: .Package
+                    about: "Packs struct fields into fewer bits using refinement types, fixed-length text and string patterns."
+                },
+                Project {
                     name: "uap-blood"
                     url: "https://github.com/Siemko/uap-blood"
                     kind: .Package
