@@ -300,6 +300,7 @@ The status shows the latest result:
 | **[bson](https://github.com/infinitytmbots/bson.blood)** | [@infinitytmbots](https://github.com/infinitytmbots) | 📦 BSON and MongoDB Extended JSON. | ✅ |
 | **[iceblood](https://github.com/nicosuave/iceblood)** | [@nicosuave](https://github.com/nicosuave) | 💻 An analytical SQL query engine for Apache Iceberg tables on object storage, written in pure Blood. | ✅ |
 | **[mongo](https://github.com/infinitytmbots/mongo.blood)** | [@infinitytmbots](https://github.com/infinitytmbots) | 📦 A MongoDB client for Blood Lang. | ✅ |
+| **[slaughter](https://github.com/oorestisime/slaughterhouse)** | [@oorestisime](https://github.com/oorestisime) | 💻 ClickHouse client for the terminal, with live server monitoring and query diagnosis, built on a native-protocol library in the same repository. | ➖ |
 
 ### 🧪 Demos and experiments
 
