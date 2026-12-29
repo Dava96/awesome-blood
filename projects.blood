@@ -1396,6 +1396,12 @@ pub fn topics() -> Vec<Topic> {
                     about: "Model Context Protocol servers and clients over stdio and HTTP, with the Tasks, Skills and MCP Apps extensions and authorization."
                 },
                 Project {
+                    name: "bloodwall"
+                    url: "https://github.com/yanstd888/bloodwall"
+                    kind: .Program
+                    about: "Local firewall between a coding agent and the model: secret redaction, credential guard, MCP scan with hash pins."
+                },
+                Project {
                     name: "rss2mcp"
                     url: "https://github.com/jamesward/rss2mcp"
                     kind: .Program
