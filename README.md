@@ -275,7 +275,7 @@ The status shows the latest result:
 | **[bloodpdf](https://github.com/ilyasakin/bloodpdf)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 HTML5 and CSS3 Paged Media to PDF 1.7 engine with TrueType UTF-8 subsetting, inline SVG, native CLI, zero-import WebAssembly, and npm, PyPI, NuGet, and Homebrew packages. | ✅ |
 | **[boodle](https://github.com/crqch/boodle)** | [@crqch](https://github.com/crqch) | 💻 Client for the Moodle learning platform, ported from Noodle. | ✅ |
 | **[bport](https://github.com/gonzalogjuka/bport)** | [@gonzalogjuka](https://github.com/gonzalogjuka) | 💻 Shows which program is using a port on Windows, and closes it after asking. | ➖ |
-| **[brsync](https://github.com/isturiz/brsync)** | [@isturiz](https://github.com/isturiz) | 💻 Early port of rsync that speaks its wire protocol, so the other end can be stock rsync. | ➖ |
+| **[brsync](https://github.com/isturiz/brsync)** | [@isturiz](https://github.com/isturiz) | 💻 Early port of rsync that speaks its wire protocol, so the other end can be stock rsync. | ✅ |
 | **[bshrink](https://github.com/gonzalogjuka/bshrink)** | [@gonzalogjuka](https://github.com/gonzalogjuka) | 💻 Makes a folder of JPEG photos take less space on Windows, without touching the originals. | ➖ |
 | **[bsort](https://github.com/smrdotgg/bsort)** | [@smrdotgg](https://github.com/smrdotgg) | 💻 Rewrite of GNU sort with the same options and output. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/83) |
 | **[bsv](https://github.com/smrdotgg/bsv)** | [@smrdotgg](https://github.com/smrdotgg) | 💻 Rewrite of xsv, to query and transform CSV files, with the same commands and output. | ✅ |
@@ -286,7 +286,7 @@ The status shows the latest result:
 | **[envbro](https://github.com/nicolasLuduena/envbro)** | [@nicolasLuduena](https://github.com/nicolasLuduena) | 💻 Encrypted local vault for development keys that can inject them into commands, with unaudited cryptography. | ✅ |
 | **[FelineStateMachine/bsed](https://github.com/FelineStateMachine/bsed)** | [@FelineStateMachine](https://github.com/FelineStateMachine) | 💻 Streaming sed that follows POSIX, with modes for GNU and macOS scripts. | ✅ |
 | **[hemo](https://github.com/G9Pedro/hemo)** | [@G9Pedro](https://github.com/G9Pedro) | 💻 Small Windows tools to edit files, take screenshots and inspect processes. | ✅ |
-| **[pdfblood](https://github.com/ohernandezdev/pdfblood)** | [@ohernandezdev](https://github.com/ohernandezdev) | 💻 Reads, edits and fills PDFs from the command line or Python: Markdown with tables, CSV and JSON, merge, split, rotate, images and forms. | ➖ |
+| **[pdfblood](https://github.com/ohernandezdev/pdfblood)** | [@ohernandezdev](https://github.com/ohernandezdev) | 💻 Reads, edits and fills PDFs from the command line or Python: Markdown with tables, CSV and JSON, merge, split, rotate, images and forms. | ✅ |
 | **[Pulse](https://github.com/ANSHSINGH050404/Pulse)** | [@ANSHSINGH050404](https://github.com/ANSHSINGH050404) | 💻 System monitor for Linux, with CPU, memory, network, GPU and processes. | ✅ |
 | **[sennctl](https://github.com/binoverfl0w/sennctl)** | [@binoverfl0w](https://github.com/binoverfl0w) | 💻 Unofficial Linux control of Sennheiser MOMENTUM 5 headphones, from noise control to equalizer. | ✅ |
 | **[sheepit-cli](https://github.com/Microck/sheepit-cli)** | [@Microck](https://github.com/Microck) | 💻 Unofficial client for the SheepIt render farm, to render Blender frames and submit projects. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/84) |
@@ -294,7 +294,7 @@ The status shows the latest result:
 | **[smrdotgg/bsed](https://github.com/smrdotgg/bsed)** | [@smrdotgg](https://github.com/smrdotgg) | 💻 Rewrite of GNU sed 4.9 with the same options and output. | ✅ |
 | **[ttb59](https://github.com/nathabonfim59/ttb59)** | [@nathabonfim59](https://github.com/nathabonfim59) | 💻 Early terminal workbench whose shells keep running when its window closes. | ✅ |
 | **[undermind](https://github.com/eznix86/undermind)** | [@eznix86](https://github.com/eznix86) | 💻 Process manager that runs a Procfile and cron jobs, and reaps zombies as PID 1 in containers. | ✅ |
-| **[zoxblood](https://github.com/isturiz/zoxblood)** | [@isturiz](https://github.com/isturiz) | 💻 Jumps to the directories you use most, a port of zoxide that shares its database and understands typos. | ➖ |
+| **[zoxblood](https://github.com/isturiz/zoxblood)** | [@isturiz](https://github.com/isturiz) | 💻 Jumps to the directories you use most, a port of zoxide that shares its database and understands typos. | ✅ |
 
 ### 💾 Databases
 
