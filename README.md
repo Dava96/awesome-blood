@@ -146,7 +146,7 @@ Made by the community, not by the Blood team. Built something in Blood? [Add it]
 
 <!-- community projects: generated from projects.blood by `blood run -- write`, do not edit by hand. -->
 
-**Browse:** [🤖 AI agents](#-ai-agents) · [🧠 AI and search](#-ai-and-search) · [🌐 APIs and networking](#-apis-and-networking) · [🎬 Audio and video](#-audio-and-video) · [📟 Command line](#-command-line) · [💾 Databases](#-databases) · [🧪 Demos and experiments](#-demos-and-experiments) · [🎨 Desktop apps](#-desktop-apps) · [🔧 Developer tools](#-developer-tools) · [🎮 Games](#-games) · [⚡ GPU](#-gpu) · [📝 Markdown](#-markdown) · [🔬 Science and geometry](#-science-and-geometry) · [🧰 Utilities](#-utilities) · [🛒 Web](#-web)
+**Browse:** [🤖 AI agents](#-ai-agents) · [🧠 AI and search](#-ai-and-search) · [🌐 APIs and networking](#-apis-and-networking) · [🎬 Audio and video](#-audio-and-video) · [📟 Command line](#-command-line) · [💾 Databases](#-databases) · [🧪 Demos and experiments](#-demos-and-experiments) · [🎨 Desktop apps](#-desktop-apps) · [🔧 Developer tools](#-developer-tools) · [🎮 Games](#-games) · [⚡ GPU](#-gpu) · [📝 Markdown](#-markdown) · [📱 Mobile](#-mobile) · [🔬 Science and geometry](#-science-and-geometry) · [🧰 Utilities](#-utilities) · [🛒 Web](#-web)
 
 📦 **Package:** add it to your project, with the command in its README.<br>
 💻 **Program:** install it and run it.
@@ -414,6 +414,12 @@ The status shows the latest result:
 | **[bloody-mrkdwn](https://github.com/Mvrxel/bloody-mrkdwn)** | [@Mvrxel](https://github.com/Mvrxel) | 💻 CommonMark to HTML renderer that passes all the CommonMark 0.31.2 examples. | ✅ |
 | **[muninn-vault-lint](https://github.com/raythurman2386/muninn-vault-lint)** | [@raythurman2386](https://github.com/raythurman2386) | 💻 Read-only linter that finds broken wikilinks, headings and block references in a Markdown vault. | ✅ |
 | **[wikilink](https://github.com/raythurman2386/blood-wikilink)** | [@raythurman2386](https://github.com/raythurman2386) | 📦 Parses Obsidian-style wikilinks, headings and block references in Markdown. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/120) |
+
+### 📱 Mobile
+
+| Project | Author | What it does | Status |
+|---|---|---|:---:|
+| **[rubro](https://github.com/caionunespn/rubro)** | [@caionunespn](https://github.com/caionunespn) | 📦 UI components for Blood Native that a command copies into your app, so you can edit them. | ➖ |
 
 ### 🔬 Science and geometry
 

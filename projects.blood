@@ -1528,5 +1528,18 @@ pub fn topics() -> Vec<Topic> {
                 },
             ]
         },
+        Topic {
+            title: "Mobile"
+            emoji: "📱"
+            projects: [
+                Project {
+                    name: "rubro"
+                    url: "https://github.com/caionunespn/rubro"
+                    kind: .Package
+                    about: "UI components for Blood Native that a command copies into your app, so you can edit them."
+                    skip: .Some("Needs Blood Native, which comes from npm.")
+                },
+            ]
+        },
     ]
 }
