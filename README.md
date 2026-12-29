@@ -275,6 +275,7 @@ The status shows the latest result:
 | **[bloodpdf](https://github.com/ilyasakin/bloodpdf)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 HTML5 and CSS3 Paged Media to PDF 1.7 engine with TrueType UTF-8 subsetting, inline SVG, native CLI, zero-import WebAssembly, and npm, PyPI, NuGet, and Homebrew packages. | ✅ |
 | **[boodle](https://github.com/crqch/boodle)** | [@crqch](https://github.com/crqch) | 💻 Client for the Moodle learning platform, ported from Noodle. | ✅ |
 | **[bport](https://github.com/gonzalogjuka/bport)** | [@gonzalogjuka](https://github.com/gonzalogjuka) | 💻 Shows which program is using a port on Windows, and closes it after asking. | ➖ |
+| **[brsync](https://github.com/isturiz/brsync)** | [@isturiz](https://github.com/isturiz) | 💻 Early port of rsync that speaks its wire protocol, so the other end can be stock rsync. | ➖ |
 | **[bshrink](https://github.com/gonzalogjuka/bshrink)** | [@gonzalogjuka](https://github.com/gonzalogjuka) | 💻 Makes a folder of JPEG photos take less space on Windows, without touching the originals. | ➖ |
 | **[bsort](https://github.com/smrdotgg/bsort)** | [@smrdotgg](https://github.com/smrdotgg) | 💻 Rewrite of GNU sort with the same options and output. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/83) |
 | **[bsv](https://github.com/smrdotgg/bsv)** | [@smrdotgg](https://github.com/smrdotgg) | 💻 Rewrite of xsv, to query and transform CSV files, with the same commands and output. | ✅ |
