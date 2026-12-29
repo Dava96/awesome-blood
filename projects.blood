@@ -411,7 +411,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "HTML5 and CSS3 Paged Media to PDF 1.7 engine with TrueType UTF-8 subsetting, inline SVG, native CLI, zero-import WebAssembly, and npm, PyPI, NuGet, and Homebrew packages."
                 },
-
+                Project {
+                    name: "pdfblood"
+                    url: "https://github.com/ohernandezdev/pdfblood"
+                    kind: .Program
+                    about: "Reads, edits and fills PDFs from the command line or Python: Markdown with tables, CSV and JSON, merge, split, rotate, images and forms."
+                },
                 Project {
                     name: "bcloc"
                     url: "https://github.com/caspiano/blood-cloc"
