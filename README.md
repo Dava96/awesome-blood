@@ -299,6 +299,7 @@ The status shows the latest result:
 | **[BloodDB](https://github.com/0xkernveil/BloodDB)** | [@0xkernveil](https://github.com/0xkernveil) | 💻 Embedded single-file database with versions, branches, diffs and merges. | ✅ |
 | **[bson](https://github.com/infinitytmbots/bson.blood)** | [@infinitytmbots](https://github.com/infinitytmbots) | 📦 BSON and MongoDB Extended JSON. | ✅ |
 | **[iceblood](https://github.com/nicosuave/iceblood)** | [@nicosuave](https://github.com/nicosuave) | 💻 An analytical SQL query engine for Apache Iceberg tables on object storage, written in pure Blood. | ✅ |
+| **[linq](https://github.com/dzmitrys-dev/linq-blood-lang)** | [@dzmitrys-dev](https://github.com/dzmitrys-dev) | 📦 Pre-alpha query library with C# LINQ-style operators over lists and streams, and a typed SQL builder for SQLite and PostgreSQL. | ➖ |
 | **[mongo](https://github.com/infinitytmbots/mongo.blood)** | [@infinitytmbots](https://github.com/infinitytmbots) | 📦 A MongoDB client for Blood Lang. | ✅ |
 | **[slaughter](https://github.com/oorestisime/slaughterhouse)** | [@oorestisime](https://github.com/oorestisime) | 💻 ClickHouse client for the terminal, with live server monitoring and query diagnosis, built on a native-protocol library in the same repository. | ➖ |
 
