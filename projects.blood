@@ -81,6 +81,13 @@ pub fn topics() -> Vec<Topic> {
                     path: .Some("llm_api")
                 },
                 Project {
+                    name: "blood-ml-lab"
+                    url: "https://github.com/AmiraliFirouzi/BLOOD-ML-LAB"
+                    kind: .Package
+                    about: "Implements machine learning algorithms from scratch in pure Blood, with tests, plots, and reproducible cross-language benchmarks."
+                    path: .Some("ml")
+                },
+                Project {
                     name: "blood-moe"
                     url: "https://github.com/0xZKnw/blood-moe"
                     kind: .Package
@@ -173,6 +180,13 @@ pub fn topics() -> Vec<Topic> {
             title: "APIs and networking"
             emoji: "🌐"
             projects: [
+                Project {
+                    name: "socketio"
+                    url: "https://github.com/JellyPork/blood-socketio"
+                    kind: .Package
+                    path: .Some("socketio")
+                    about: "Socket.IO server and client that works with the official JavaScript packages."
+                },
                 Project {
                     name: "blood-fetch"
                     url: "https://github.com/jamesward/blood-fetch"
@@ -392,6 +406,13 @@ pub fn topics() -> Vec<Topic> {
             emoji: "📟"
             projects: [
                 Project {
+                    name: "bloodpdf"
+                    url: "https://github.com/ilyasakin/bloodpdf"
+                    kind: .Program
+                    about: "HTML5 and CSS3 Paged Media to PDF 1.7 engine with TrueType UTF-8 subsetting, inline SVG, native CLI, zero-import WebAssembly, and npm, PyPI, NuGet, and Homebrew packages."
+                },
+
+                Project {
                     name: "bcloc"
                     url: "https://github.com/caspiano/blood-cloc"
                     kind: .Program
@@ -583,6 +604,13 @@ pub fn topics() -> Vec<Topic> {
                     about: "Early port of rsync that speaks its wire protocol, so the other end can be stock rsync."
                 },
                 Project {
+                    name: "bshrink"
+                    url: "https://github.com/gonzalogjuka/bshrink"
+                    kind: .Program
+                    about: "Makes a folder of JPEG photos take less space on Windows, without touching the originals."
+                    skip: .Some("Needs Windows.")
+                },
+                Project {
                     name: "bwho"
                     url: "https://github.com/gonzalogjuka/bwho"
                     kind: .Program
@@ -595,6 +623,12 @@ pub fn topics() -> Vec<Topic> {
             title: "Databases"
             emoji: "💾"
             projects: [
+                Project {
+                    name: "linq"
+                    url: "https://github.com/dzmitrys-dev/linq-blood-lang"
+                    kind: .Package
+                    about: "Pre-alpha query library with C# LINQ-style operators over lists and streams, and a typed SQL builder for SQLite and PostgreSQL."
+                },
                 Project {
                     name: "bson"
                     url: "https://github.com/infinitytmbots/bson.blood"
@@ -618,6 +652,13 @@ pub fn topics() -> Vec<Topic> {
                     url: "https://github.com/nicosuave/iceblood",
                     kind: .Program,
                     about: "An analytical SQL query engine for Apache Iceberg tables on object storage, written in pure Blood."
+                },
+                Project {
+                    name: "slaughter"
+                    url: "https://github.com/oorestisime/slaughterhouse"
+                    kind: .Program
+                    about: "ClickHouse client for the terminal, with live server monitoring and query diagnosis, built on a native-protocol library in the same repository."
+                    path: .Some("cli")
                 },
             ]
         },
@@ -726,6 +767,13 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Unofficial macOS client for Jellyfin media servers."
                     skip: .Some("Needs macOS.")
+                },
+                Project {
+                    name: "Bloodsnap"
+                    url: "https://github.com/navinor/bloodsnap"
+                    kind: .Program
+                    about: "Takes and marks up screenshots and records the screen on Windows, with experimental macOS and Linux builds."
+                    skip: .Some("Needs X11, Cairo, D-Bus and ffmpeg.")
                 },
                 Project {
                     name: "bloodliner"
@@ -843,6 +891,13 @@ pub fn topics() -> Vec<Topic> {
             title: "Developer tools"
             emoji: "🔧"
             projects: [
+                Project {
+                    name: "bloodywasm-optimizer"
+                    url: "https://github.com/ilyasakin/bloodywasm-optimizer"
+                    kind: .Program
+                    about: "Pure-Blood WebAssembly binary optimizer with a wasm-opt-compatible native CLI, self-hosting zero-import WebAssembly build, and npm, PyPI, NuGet, and Homebrew packages."
+                },
+
                 Project {
                     name: "bloodywasm"
                     url: "https://github.com/ilyasakin/bloodywasm"
@@ -1026,6 +1081,13 @@ pub fn topics() -> Vec<Topic> {
             title: "Games"
             emoji: "🎮"
             projects: [
+                Project {
+                    name: "bloodquake"
+                    url: "https://github.com/ilyasakin/bloodquake"
+                    kind: .Program
+                    about: "Quake 1 BSP29 and MDL software renderer and engine in pure Blood targeting native ANSI terminals and zero-import WebAssembly."
+                },
+
                 Project {
                     name: "blooddoom"
                     url: "https://github.com/ilyasakin/blooddoom"
@@ -1304,6 +1366,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🤖"
             projects: [
                 Project {
+                    name: "blood-instructor"
+                    url: "https://github.com/Zul-Qarnain/blood-instructor"
+                    kind: .Package
+                    about: "Structured extraction library for Blood agents that validates OpenAI-compatible model JSON replies against a schema and retries with the exact validation errors."
+                },
+                Project {
                     name: "argos"
                     url: "https://github.com/ribelo/argos"
                     kind: .Program
@@ -1386,13 +1454,6 @@ pub fn topics() -> Vec<Topic> {
                     url: "https://github.com/oieduardorabelo/openrouter-blood-sdk"
                     kind: .Package
                     about: "Unofficial OpenRouter SDK, from chat and streaming to embeddings, images and audio."
-                },
-                Project {
-                    name: "slb350/sanguine"
-                    url: "https://github.com/slb350/sanguine"
-                    kind: .Program
-                    about: "Extensible coding agent for the terminal."
-                    skip: .Some("Needs the libcurl headers.")
                 },
                 Project {
                     name: "type-o"
@@ -1519,6 +1580,13 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Draws social cards from a title and photos, for sites in PHP, Python or JavaScript."
                     path: .Some("engine")
+                },
+                Project {
+                    name: "bsoup"
+                    url: "https://github.com/dallas-ng/bsoup"
+                    kind: .Package
+                    about: "Port of Python's Beautiful Soup that parses, searches, edits and prints HTML and XML."
+                    path: .Some("pkg/bsoup")
                 },
                 Project {
                     name: "html-sanitizer.blood"
