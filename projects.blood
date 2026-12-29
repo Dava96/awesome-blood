@@ -392,6 +392,13 @@ pub fn topics() -> Vec<Topic> {
             emoji: "📟"
             projects: [
                 Project {
+                    name: "bloodpdf"
+                    url: "https://github.com/ilyasakin/bloodpdf"
+                    kind: .Program
+                    about: "HTML5 and CSS3 Paged Media to PDF 1.7 engine with TrueType UTF-8 subsetting, inline SVG, native CLI, zero-import WebAssembly, and npm, PyPI, NuGet, and Homebrew packages."
+                },
+
+                Project {
                     name: "bcloc"
                     url: "https://github.com/caspiano/blood-cloc"
                     kind: .Program
@@ -574,6 +581,13 @@ pub fn topics() -> Vec<Topic> {
                     url: "https://github.com/gonzalogjuka/bport"
                     kind: .Program
                     about: "Shows which program is using a port on Windows, and closes it after asking."
+                    skip: .Some("Needs Windows.")
+                },
+                Project {
+                    name: "bshrink"
+                    url: "https://github.com/gonzalogjuka/bshrink"
+                    kind: .Program
+                    about: "Makes a folder of JPEG photos take less space on Windows, without touching the originals."
                     skip: .Some("Needs Windows.")
                 },
                 Project {
@@ -838,6 +852,13 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🔧"
             projects: [
                 Project {
+                    name: "bloodywasm-optimizer"
+                    url: "https://github.com/ilyasakin/bloodywasm-optimizer"
+                    kind: .Program
+                    about: "Pure-Blood WebAssembly binary optimizer with a wasm-opt-compatible native CLI, self-hosting zero-import WebAssembly build, and npm, PyPI, NuGet, and Homebrew packages."
+                },
+
+                Project {
                     name: "bloodywasm"
                     url: "https://github.com/ilyasakin/bloodywasm"
                     kind: .Package
@@ -1020,6 +1041,13 @@ pub fn topics() -> Vec<Topic> {
             title: "Games"
             emoji: "🎮"
             projects: [
+                Project {
+                    name: "bloodquake"
+                    url: "https://github.com/ilyasakin/bloodquake"
+                    kind: .Program
+                    about: "Quake 1 BSP29 and MDL software renderer and engine in pure Blood targeting native ANSI terminals and zero-import WebAssembly."
+                },
+
                 Project {
                     name: "blooddoom"
                     url: "https://github.com/ilyasakin/blooddoom"
@@ -1297,14 +1325,7 @@ pub fn topics() -> Vec<Topic> {
             title: "AI agents"
             emoji: "🤖"
             projects: [
-                
                 Project {
-                name: "bloodwall"
-                url: "https://github.com/yanstd888/bloodwall"
-                kind: .Program
-                about: "Local firewall between a coding agent and the model: secret redaction, credential guard, MCP scan with hash pins."
-},
-Project {
                     name: "argos"
                     url: "https://github.com/ribelo/argos"
                     kind: .Program
@@ -1316,6 +1337,12 @@ Project {
                     url: "https://github.com/jamesward/blood-mcp"
                     kind: .Package
                     about: "Model Context Protocol servers and clients over stdio and HTTP, with the Tasks, Skills and MCP Apps extensions and authorization."
+                },
+                Project {
+                    name: "bloodwall"
+                    url: "https://github.com/yanstd888/bloodwall"
+                    kind: .Program
+                    about: "Local firewall between a coding agent and the model: secret redaction, credential guard, MCP scan with hash pins."
                 },
                 Project {
                     name: "rss2mcp"
@@ -1387,13 +1414,6 @@ Project {
                     url: "https://github.com/oieduardorabelo/openrouter-blood-sdk"
                     kind: .Package
                     about: "Unofficial OpenRouter SDK, from chat and streaming to embeddings, images and audio."
-                },
-                Project {
-                    name: "slb350/sanguine"
-                    url: "https://github.com/slb350/sanguine"
-                    kind: .Program
-                    about: "Extensible coding agent for the terminal."
-                    skip: .Some("Needs the libcurl headers.")
                 },
                 Project {
                     name: "type-o"
