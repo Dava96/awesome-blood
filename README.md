@@ -181,7 +181,6 @@ The status shows the latest result:
 | **[odst](https://github.com/jackbisceglia/odst)** | [@jackbisceglia](https://github.com/jackbisceglia) | 💻 Early engine that runs coding agent sessions and lets you follow them from several clients. | ✅ |
 | **[openrouter-blood-sdk](https://github.com/oieduardorabelo/openrouter-blood-sdk)** | [@oieduardorabelo](https://github.com/oieduardorabelo) | 📦 Unofficial OpenRouter SDK, from chat and streaming to embeddings, images and audio. | ✅ |
 | **[rss2mcp](https://github.com/jamesward/rss2mcp)** | [@jamesward](https://github.com/jamesward) | 💻 MCP server that sends agents an event for each new item of an RSS or Atom feed. | ✅ |
-| **[slb350/sanguine](https://github.com/slb350/sanguine)** | [@slb350](https://github.com/slb350) | 💻 Extensible coding agent for the terminal. | ➖ |
 | **[type-o](https://github.com/oorestisime/type-o)** | [@oorestisime](https://github.com/oorestisime) | 📦 Early library to call AI models from several providers through one interface, with tools and typed answers. | ✅ |
 
 ### 🧠 AI and search
