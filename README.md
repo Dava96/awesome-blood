@@ -233,6 +233,7 @@ The status shows the latest result:
 | **[postshiba-blood](https://github.com/postshiba/postshiba-blood)** | [@postshiba](https://github.com/postshiba) | 📦 Experimental client for the PostShiba email API, with stubs to test sends offline. | ➖ |
 | **[sanguicord](https://github.com/orkuhh/sanguicord/tree/HEAD/core)** | [@orkuhh](https://github.com/orkuhh) | 📦 Discord bot library with typed events, slash commands, message builders and offline replay without system capabilities. | ✅ |
 | **[sanguicord.live](https://github.com/orkuhh/sanguicord/tree/HEAD/live)** | [@orkuhh](https://github.com/orkuhh) | 📦 Native Discord Gateway and REST transport for Sanguicord with session resume and rate limits, using Blood’s experimental, unaudited TLS. | ✅ |
+| **[socketio](https://github.com/JellyPork/blood-socketio)** | [@JellyPork](https://github.com/JellyPork) | 📦 Socket.IO server and client that works with the official JavaScript packages. | ➖ |
 | **[telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood)** | [@distortriver](https://github.com/distortriver) | 📦 Telegram Bot API library with every method and type, long polling, webhooks and file uploads. | ✅ |
 | **[temporal-blood](https://github.com/jmeyers35/temporal-blood)** | [@jmeyers35](https://github.com/jmeyers35) | 📦 Experimental Temporal SDK that runs workflows written in Blood over gRPC. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/170) |
 

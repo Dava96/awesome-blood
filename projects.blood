@@ -181,6 +181,13 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🌐"
             projects: [
                 Project {
+                    name: "socketio"
+                    url: "https://github.com/JellyPork/blood-socketio"
+                    kind: .Package
+                    path: .Some("socketio")
+                    about: "Socket.IO server and client that works with the official JavaScript packages."
+                },
+                Project {
                     name: "blood-fetch"
                     url: "https://github.com/jamesward/blood-fetch"
                     kind: .Package
