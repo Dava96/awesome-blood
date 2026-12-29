@@ -272,7 +272,7 @@ The status shows the latest result:
 | **[bloodground](https://github.com/praveenperera/bloodground)** | [@praveenperera](https://github.com/praveenperera) | 💻 Five small programs, including a graph auditor, a speaker diff for RTTM files and a Markdown indexer. | ✅ |
 | **[bloodkit](https://github.com/ilyasakin/bloodkit)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 Sandboxed virtual Bash shell and in-memory VFS in pure Blood with native CLI, C ABI and zero-import WebAssembly. | ✅ |
 | **[BloodLog](https://github.com/0xkernveil/BloodLog)** | [@0xkernveil](https://github.com/0xkernveil) | 💻 Detects and correlates events in local logs of many formats, with Sigma rules. | ✅ |
-| **[bloodpdf](https://github.com/ilyasakin/bloodpdf)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 HTML5 and CSS3 Paged Media to PDF 1.7 engine with TrueType UTF-8 subsetting, inline SVG, native CLI, zero-import WebAssembly, and npm, PyPI, NuGet, and Homebrew packages. | ➖ |
+| **[bloodpdf](https://github.com/ilyasakin/bloodpdf)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 HTML5 and CSS3 Paged Media to PDF 1.7 engine with TrueType UTF-8 subsetting, inline SVG, native CLI, zero-import WebAssembly, and npm, PyPI, NuGet, and Homebrew packages. | ✅ |
 | **[boodle](https://github.com/crqch/boodle)** | [@crqch](https://github.com/crqch) | 💻 Client for the Moodle learning platform, ported from Noodle. | ✅ |
 | **[bport](https://github.com/gonzalogjuka/bport)** | [@gonzalogjuka](https://github.com/gonzalogjuka) | 💻 Shows which program is using a port on Windows, and closes it after asking. | ➖ |
 | **[bshrink](https://github.com/gonzalogjuka/bshrink)** | [@gonzalogjuka](https://github.com/gonzalogjuka) | 💻 Makes a folder of JPEG photos take less space on Windows, without touching the originals. | ➖ |
@@ -365,7 +365,7 @@ The status shows the latest result:
 | **[bloodbank](https://github.com/consolelabs/bloodbank)** | [@consolelabs](https://github.com/consolelabs) | 💻 Finds Blood libraries on GitHub, and checks that they install and compile. | ✅ |
 | **[bloodver](https://github.com/wezter96/bloodver)** | [@wezter96](https://github.com/wezter96) | 💻 Alpha npm-style semantic versions and ranges for Node.js, with a WebAssembly core. | ✅ |
 | **[bloodywasm](https://github.com/ilyasakin/bloodywasm)** | [@ilyasakin](https://github.com/ilyasakin) | 📦 Pure-Blood WebAssembly 1.0 and WASI Preview 1 runtime with native CLI, C ABI and zero-import Wasm-in-Wasm. | ✅ |
-| **[bloodywasm-optimizer](https://github.com/ilyasakin/bloodywasm-optimizer)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 Pure-Blood WebAssembly binary optimizer with a wasm-opt-compatible native CLI, self-hosting zero-import WebAssembly build, and npm, PyPI, NuGet, and Homebrew packages. | ➖ |
+| **[bloodywasm-optimizer](https://github.com/ilyasakin/bloodywasm-optimizer)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 Pure-Blood WebAssembly binary optimizer with a wasm-opt-compatible native CLI, self-hosting zero-import WebAssembly build, and npm, PyPI, NuGet, and Homebrew packages. | ✅ |
 | **[blu](https://github.com/cortesi/blu)** | [@cortesi](https://github.com/cortesi) | 📦 An embeddable Luau runtime written in Blood, with a type checker, bytecode compiler and virtual machine. | ➖ |
 | **[blud](https://github.com/2na3k/blud)** | [@2na3k](https://github.com/2na3k) | 💻 Language server for Blood, with clients for VS Code, Zed and Neovim. | ✅ |
 | **[bpip](https://github.com/tryalan-ai/bpip)** | [@tryalan-ai](https://github.com/tryalan-ai) | 💻 Reimplementation of pip that installs Python packages. | ➖ |
@@ -390,7 +390,7 @@ The status shows the latest result:
 | **[bloodcraft](https://github.com/nearbycoder/bloodcraft)** | [@nearbycoder](https://github.com/nearbycoder) | 💻 Sandbox game made of blocks, alone or with friends, with plugins. | ➖ |
 | **[blooddoom](https://github.com/ilyasakin/blooddoom)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 DOOM .wad engine in pure Blood targeting native ANSI terminals and 294 KB zero-import WebAssembly. | ✅ |
 | **[bloodopolis](https://github.com/SuarezPM/bloodopolis)** | [@SuarezPM](https://github.com/SuarezPM) | 💻 City simulation ported from Micropolis, with a country of 1,000 live cities in one browser tab. | ✅ |
-| **[bloodquake](https://github.com/ilyasakin/bloodquake)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 Quake 1 BSP29 and MDL software renderer and engine in pure Blood targeting native ANSI terminals and zero-import WebAssembly. | ➖ |
+| **[bloodquake](https://github.com/ilyasakin/bloodquake)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 Quake 1 BSP29 and MDL software renderer and engine in pure Blood targeting native ANSI terminals and zero-import WebAssembly. | ✅ |
 | **[bloodsweeper](https://github.com/luiscleto/bloodsweeper)** | [@luiscleto](https://github.com/luiscleto) | 💻 Minesweeper with a no-guess assist, playable in the browser. | ✅ |
 | **[bloody](https://github.com/devteapot/bloody)** | [@devteapot](https://github.com/devteapot) | 💻 Game engine for 2D, 3D, servers and the web, built on an entity component system. | ➖ |
 | **[boom](https://github.com/pank-su/boom)** | [@pank-su](https://github.com/pank-su) | 💻 Alpha port of DOOM that runs the Freedoom campaigns, natively and in the browser. | ✅ |
