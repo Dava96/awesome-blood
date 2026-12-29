@@ -1360,6 +1360,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🤖"
             projects: [
                 Project {
+                    name: "blood-instructor"
+                    url: "https://github.com/Zul-Qarnain/blood-instructor"
+                    kind: .Package
+                    about: "Structured extraction library for Blood agents that validates OpenAI-compatible model JSON replies against a schema and retries with the exact validation errors."
+                },
+                Project {
                     name: "argos"
                     url: "https://github.com/ribelo/argos"
                     kind: .Program
