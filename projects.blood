@@ -736,6 +736,13 @@ pub fn topics() -> Vec<Topic> {
                     skip: .Some("Needs macOS.")
                 },
                 Project {
+                    name: "Bloodsnap"
+                    url: "https://github.com/navinor/bloodsnap"
+                    kind: .Program
+                    about: "Takes and marks up screenshots and records the screen on Windows, with experimental macOS and Linux builds."
+                    skip: .Some("Needs X11, Cairo, D-Bus and ffmpeg.")
+                },
+                Project {
                     name: "bloodliner"
                     url: "https://github.com/saiashirwad/bloodliner"
                     kind: .Program
