@@ -1382,13 +1382,6 @@ pub fn topics() -> Vec<Topic> {
                     about: "Unofficial OpenRouter SDK, from chat and streaming to embeddings, images and audio."
                 },
                 Project {
-                    name: "slb350/sanguine"
-                    url: "https://github.com/slb350/sanguine"
-                    kind: .Program
-                    about: "Extensible coding agent for the terminal."
-                    skip: .Some("Needs the libcurl headers.")
-                },
-                Project {
                     name: "type-o"
                     url: "https://github.com/oorestisime/type-o"
                     kind: .Package
